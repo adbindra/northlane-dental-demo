@@ -14,7 +14,7 @@ Built free with [Teasoft AI Website Builder](https://teasoft.in/tools/ai-website
 - https://adbindra.github.io/northlane-dental-demo/privacy-policy/
 - https://adbindra.github.io/northlane-dental-demo/terms-and-conditions/
 - https://adbindra.github.io/northlane-dental-demo/blog/how-to-prepare-for-a-same-day-dental-visit/
-- https://adbindra.github.io/northlane-dental-demo/blog/choosing-the-right-invisible-braces-for-work-life-/
+- https://adbindra.github.io/northlane-dental-demo/blog/clear-aligners-or-metal-braces/
 
 ## Update the website
 Open the builder, click **Update my live website**, make your changes and click **Update live site**.
